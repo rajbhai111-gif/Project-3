@@ -1,1 +1,186 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Pricing Cards</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="pricing-section">
+
+        <!-- Heading -->
+        <div class="heading">
+
+            <p class="subtitle">SIMPLE PRICING</p>
+
+            <h1>Choose Your Plan</h1>
+
+            <p class="description">
+                Find the perfect plan for your needs.
+                Upgrade anytime.
+            </p>
+
+        </div>
+
+        <!-- Monthly Yearly Toggle -->
+        <div class="billing-toggle">
+
+            <button
+                type="button"
+                id="monthly"
+                class="active"
+                aria-pressed="true">
+
+                Monthly
+
+            </button>
+
+            <button
+                type="button"
+                id="yearly"
+                aria-pressed="false">
+
+                Yearly
+
+            </button>
+
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <!-- Starter Plan -->
+            <article class="card">
+
+                <h2>Starter</h2>
+
+                <p class="plan-description">
+                    Perfect for beginners.
+                </p>
+
+                <div class="price"
+                    data-monthly="199"
+                    data-yearly="1910">
+
+                    <span class="amount">₹199</span>
+
+                    <span class="unit">/ month</span>
+
+                </div>
+
+                <ul>
+
+                    <li>5 Projects</li>
+                    <li>Basic Support</li>
+                    <li>10 GB Storage</li>
+                    <li>Basic Analytics</li>
+                    <li>Email Support</li>
+
+                </ul>
+
+                <button type="button" class="plan-button">
+                    Get Started
+                </button>
+
+            </article>
+
+
+            <!-- Pro Plan -->
+            <article class="card popular">
+
+                <div class="ribbon">
+                    POPULAR
+                </div>
+
+                <h2>Pro</h2>
+
+                <p class="plan-description">
+                    Best for growing businesses.
+                </p>
+
+                <div class="price"
+                    data-monthly="499"
+                    data-yearly="4790">
+
+                    <span class="amount">₹499</span>
+
+                    <span class="unit">/ month</span>
+
+                </div>
+
+                <ul>
+
+                    <li>Unlimited Projects</li>
+                    <li>Priority Support</li>
+                    <li>100 GB Storage</li>
+                    <li>Advanced Analytics</li>
+                    <li>Team Collaboration</li>
+
+                </ul>
+
+                <button type="button" class="plan-button">
+                    Get Started
+                </button>
+
+            </article>
+
+
+            <!-- Team Plan -->
+            <article class="card">
+
+                <h2>Team</h2>
+
+                <p class="plan-description">
+                    Perfect for large teams.
+                </p>
+
+                <div class="price"
+                    data-monthly="999"
+                    data-yearly="9590">
+
+                    <span class="amount">₹999</span>
+
+                    <span class="unit">/ month</span>
+
+                </div>
+
+                <ul>
+
+                    <li>Unlimited Projects</li>
+                    <li>24/7 Support</li>
+                    <li>Unlimited Storage</li>
+                    <li>Premium Analytics</li>
+                    <li>Team Management</li>
+
+                </ul>
+
+                <button type="button" class="plan-button">
+                    Get Started
+                </button>
+
+            </article>
+
+        </div>
+
+        <!-- Footer -->
+        <footer>
+
+            © 2026 Pricing Plans. All Rights Reserved.
+
+        </footer>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
